@@ -1,0 +1,147 @@
+codice_territorio,territorio,sigla_provincia
+001272,Torino,TO
+010025,Genova,GE
+015146,Milano,MI
+023091,Verona,VR
+027042,Venezia,VE
+037006,Bologna,BO
+048017,Firenze,FI
+058091,Roma,RM
+063049,Napoli,NA
+072006,Bari,BA
+082053,Palermo,PA
+087015,Catania,CT
+IT,Italia,
+IT108,Monza e della Brianza,
+IT109,Fermo,
+IT110,Barletta-Andria-Trani,
+ITC,Nord-ovest,
+ITC1,Piemonte,
+ITC11,Torino,TO
+ITC12,Vercelli,VC
+ITC13,Biella,BI
+ITC14,Verbano-Cusio-Ossola,VB
+ITC15,Novara,NO
+ITC16,Cuneo,CN
+ITC17,Asti,AT
+ITC18,Alessandria,AL
+ITC2,Valle d'Aosta / Vallée d'Aoste,
+ITC20,Valle d'Aosta / Vallée d'Aoste,AO
+ITC3,Liguria,
+ITC31,Imperia,IM
+ITC32,Savona,SV
+ITC33,Genova,GE
+ITC34,La Spezia,SP
+ITC4,Lombardia,
+ITC41,Varese,VA
+ITC42,Como,CO
+ITC43,Lecco,LC
+ITC44,Sondrio,SO
+ITC45,Milano,
+ITC46,Bergamo,BG
+ITC47,Brescia,BS
+ITC48,Pavia,PV
+ITC49,Lodi,LO
+ITC4A,Cremona,CR
+ITC4B,Mantova,MN
+ITD,Nord-est,
+ITD1,Provincia Autonoma Bolzano / Bozen,
+ITD10,Bolzano / Bozen,
+ITD2,Provincia Autonoma Trento,
+ITD20,Trento,
+ITD3,Veneto,
+ITD31,Verona,
+ITD32,Vicenza,
+ITD33,Belluno,
+ITD34,Treviso,
+ITD35,Venezia,
+ITD36,Padova,
+ITD37,Rovigo,
+ITD4,Friuli-Venezia Giulia,
+ITD41,Pordenone,
+ITD42,Udine,
+ITD43,Gorizia,
+ITD44,Trieste,
+ITD5,Emilia-Romagna,
+ITD51,Piacenza,
+ITD52,Parma,
+ITD53,Reggio nell'Emilia,
+ITD54,Modena,
+ITD55,Bologna,
+ITD56,Ferrara,
+ITD57,Ravenna,
+ITD58,Forlì-Cesena,
+ITD59,Rimini,
+ITDA,Trentino Alto Adige / Südtirol,
+ITE,Centro,
+ITE1,Toscana,
+ITE11,Massa-Carrara,
+ITE12,Lucca,
+ITE13,Pistoia,
+ITE14,Firenze,
+ITE15,Prato,
+ITE16,Livorno,
+ITE17,Pisa,
+ITE18,Arezzo,
+ITE19,Siena,
+ITE1A,Grosseto,
+ITE2,Umbria,
+ITE21,Perugia,
+ITE22,Terni,
+ITE3,Marche,
+ITE31,Pesaro e Urbino,
+ITE32,Ancona,
+ITE33,Macerata,
+ITE34,Ascoli Piceno,
+ITE4,Lazio,
+ITE41,Viterbo,
+ITE42,Rieti,
+ITE43,Roma,
+ITE44,Latina,
+ITE45,Frosinone,
+ITF,Sud,
+ITF1,Abruzzo,
+ITF11,L'Aquila,AQ
+ITF12,Teramo,TE
+ITF13,Pescara,PE
+ITF14,Chieti,CH
+ITF2,Molise,
+ITF21,Isernia,IS
+ITF22,Campobasso,CB
+ITF3,Campania,
+ITF31,Caserta,CE
+ITF32,Benevento,BN
+ITF33,Napoli,NA
+ITF34,Avellino,AV
+ITF35,Salerno,SA
+ITF4,Puglia,
+ITF41,Foggia,
+ITF42,Bari,
+ITF43,Taranto,TA
+ITF44,Brindisi,BR
+ITF45,Lecce,LE
+ITF5,Basilicata,
+ITF51,Potenza,PZ
+ITF52,Matera,MT
+ITF6,Calabria,
+ITF61,Cosenza,CS
+ITF62,Crotone,KR
+ITF63,Catanzaro,CZ
+ITF64,Vibo Valentia,VV
+ITF65,Reggio di Calabria,RC
+ITG,Isole,
+ITG1,Sicilia,
+ITG11,Trapani,TP
+ITG12,Palermo,PA
+ITG13,Messina,ME
+ITG14,Agrigento,AG
+ITG15,Caltanissetta,CL
+ITG16,Enna,EN
+ITG17,Catania,CT
+ITG18,Ragusa,RG
+ITG19,Siracusa,SR
+ITG2,Sardegna,
+ITG25,Sassari,
+ITG26,Nuoro,
+ITG27,Cagliari,
+ITG28,Oristano,
